@@ -11,7 +11,7 @@ Get the [latest release](https://github.com/gramnaters/zeo/releases/latest).
 <!-- LATEST_BUILD_START -->
 | Build | Version | APK |
 |-------|---------|-----|
-| `260120` | `26.11.23.1` | [Download](https://github.com/gramnaters/zeo/releases/download/260120/Zeo-v26.11.23.1-arm64.apk) |
+| `260121` | `26.11.23.1` | [Download](https://github.com/gramnaters/zeo/releases/download/260121/Zeo-v26.11.23.1-arm64.apk) |
 <!-- LATEST_BUILD_END -->
 
 ## Install
