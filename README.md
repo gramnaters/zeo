@@ -1,4 +1,4 @@
-# Zeo — community patched Hotstar build
+# Zeo — community patched build
 
 [![CI](https://github.com/gramnaters/zeo/actions/workflows/ci.yml/badge.svg)](https://github.com/gramnaters/zeo/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/gramnaters/zeo?label=release)](https://github.com/gramnaters/zeo/releases/latest)
@@ -13,7 +13,7 @@ grab the latest or roll back to any prior release.
 <!-- LATEST_BUILD_START -->
 | Build | Version | APK |
 |-------|---------|-----|
-| `260122` | `26.11.23.1` | [Download](https://github.com/gramnaters/zeo/releases/download/260122/Zeo-v26.11.23.1-arm64.apk) |
+| `260121` | `26.11.23.1` | [Download](https://github.com/gramnaters/zeo/releases/download/260121/Zeo-v26.11.23.1-arm64.apk) |
 <!-- LATEST_BUILD_END -->
 
 ## Install
@@ -23,7 +23,7 @@ grab the latest or roll back to any prior release.
 
 ## How it works
 
-A weekly CI run (Monday 06:00 UTC) checks APKPure for a new Hotstar version.
+A weekly CI run (Monday 06:00 UTC) checks APKPure for a new version.
 If one's out, the pipeline downloads the base APK, decompiles it with apktool,
 injects two smali patches — `CookieSeeder` (seeds auth cookies from repo
 secrets into `assets/cookies/` on first launch) and `CookieFileReader` —
@@ -31,7 +31,7 @@ patches `UserPreferences` to return the seeded token, recompiles, signs with
 the repo keystore, and publishes a new release. Old releases are never pruned,
 so every prior build stays available.
 
-The auth JWT renews at build time through Hotstar's `switchProfile` BFF
+The auth JWT renews at build time through its `switchProfile` BFF
 endpoint, so a fresh build ships with a live token. The in-app seeder then
 takes over for subsequent renewals.
 
@@ -41,7 +41,7 @@ Fork the repo, set these repo secrets under *Settings → Secrets and variables 
 
 | Secret | What |
 |---|---|
-| `COOKIE_SESSION_USER_UP` | Hotstar JWT (`userUP` cookie) |
+| `COOKIE_SESSION_USER_UP` | JWT (`userUP` cookie) |
 | `COOKIE_USER_UP` | same JWT, static seed copy |
 | `COOKIE_USER_HID` | `userHID` cookie |
 | `COOKIE_USER_PID` | `userPID` cookie |
@@ -55,7 +55,6 @@ Then run the **Build** workflow manually, or wait for the weekly check.
 
 ## Disclaimer
 
-Unofficial community patch build for personal use. Not affiliated with,
-endorsed by, or related to Hotstar, Disney, Jio, or Star. The account
+Unofficial community patch build for personal use.The account
 credentials seeded into this repo's builds belong to the repo owner — use your
 own account's cookies to build for yourself.
