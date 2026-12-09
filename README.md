@@ -13,7 +13,7 @@ grab the latest or roll back to any prior release.
 <!-- LATEST_BUILD_START -->
 | Build | Version | APK |
 |-------|---------|-----|
-| `260121` | `26.11.23.1` | [Download](https://github.com/gramnaters/zeo/releases/download/260121/Zeo-v26.11.23.1-arm64.apk) |
+| `260122` | `26.11.23.1` | [Download](https://github.com/gramnaters/zeo/releases/download/260122/Zeo-v26.11.23.1-arm64.apk) |
 <!-- LATEST_BUILD_END -->
 
 ## Install
