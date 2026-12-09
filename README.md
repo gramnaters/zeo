@@ -4,7 +4,7 @@
 [![Release](https://img.shields.io/github/v/release/gramnaters/zeo?label=release)](https://github.com/gramnaters/zeo/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/gramnaters/zeo/total)](https://github.com/gramnaters/zeo/releases)
 
-Patched Hotstar / Disney+ APK with premium auth baked in at the smali layer.
+Patched Zeo APK with premium auth baked in at the smali layer.
 Rebuilt weekly when upstream ships a new version. Every build stays online —
 grab the latest or roll back to any prior release.
 
